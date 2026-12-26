@@ -67,7 +67,7 @@ python scripts/build_report.py
 python scripts/export_report_html.py
 ```
 
-The latest user-reported local unit suite had 29 tests: 27 passed and 2 skipped because Airflow was not installed. These are not interchangeable with the eight educational checks. The notebook and HTML read a tracked corrected sequential summary. Do not rerun the expensive principal simulation simply to read these appendices.
+A [GitHub Actions run on Ubuntu/Python 3.11](https://github.com/sileshith/fraud-control-experiment/actions/runs/52020839476) reported **38 unit tests, 36 passing and 2 Airflow-dependent skips**, including nine new appendix-reference tests. These are not interchangeable with the eight educational calculations, whose results are checked by those tests. The notebook and HTML read a tracked corrected sequential summary. Do not rerun the expensive principal simulation simply to read these appendices.
 
 ## References and scientific boundaries
 
