@@ -23,6 +23,8 @@ Direct build dependencies observed locally are recorded in `requirements-report.
 `reports/fraud_experiment_interim.ipynb` is an executed local snapshot, with a readable HTML export and figure data in `reports/`. It is synthetic and descriptive, not a decision or deployment recommendation. It runs the existing smoke pipeline using a fresh temporary output directory. To rebuild from the repository root with installed notebook dependencies: `python scripts/build_report.py`; to export: `python scripts/export_report_html.py`.
 The notebook starts a fresh kernel but its recorded run used the existing local environment, not a verified clean installation. Raw nbconvert warns about five image descriptions; the export script adds reviewed descriptions to the HTML. Accessibility is not certified. Full event-level QA, sequential/guardrail operating characteristics, a locked clean rerun, operations demo and presentation are interim prototypes, not production-ready.
 
+Third-party notices for the generated HTML are in [docs/third_party_licenses/README.md](docs/third_party_licenses/README.md). No project-wide license is specified.
+
 ## Offline operations prototype
 Open `dashboard/index.html` locally for a scripted synthetic replay and test-only verification workflow. It makes no deployment or fraud-classification claim. See [scope and manual smoke](docs/operations_demo.md).
 
