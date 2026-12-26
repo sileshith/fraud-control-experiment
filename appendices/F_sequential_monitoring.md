@@ -28,7 +28,7 @@ The [tracked corrected summary](../results/stop_followup_corrected_20261226/summ
 
 For A/A crossings, \(\mathrm{MCSE}=\sqrt{.048(1-.048)/1000}\approx0.00676\), or 0.676 percentage points. The retained exact 95% Monte Carlo interval is approximately **3.56% to 6.31%**. This describes numerical uncertainty in the simulated crossing probability, **not** uncertainty about a real fraud effect.
 
-The historical [original surrogate](../results/sequential_20261226/summary.json) was INCOMPLETE and used 997 *valid-only* replicates per scenario. A first follow-up was superseded after a misplaced \`break\` stopped a run at the first look without a decision. The corrected script evaluates subsequent looks when needed, with regression tests for proper stop behavior.
+The historical [original surrogate](../results/sequential_20261226/summary.json) was INCOMPLETE and used 997 *valid-only* replicates per scenario. A first follow-up was superseded after a misplaced `break` stopped a run at the first look without a decision. The corrected script evaluates subsequent looks when needed, with regression tests for proper stop behavior.
 
 ## F.3 Distinctions and pitfalls
 
