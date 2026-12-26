@@ -24,7 +24,7 @@ This is an **educational reference collection** attached to a reproducible synth
 
 **Interpretation of status:** “Implemented” means the project contains relevant software, not that its real-world identification or production validity is established. “Educational” uses separate synthetic examples, not the retained fraud-control primary decision. “Background” is explanatory and has not been implemented as a causal evaluation of this project.
 
-## Quick mathematical lookup
+**[Formula and symbol atlas](FORMULA_AND_SYMBOL_ATLAS.md):** a consolidated, unit-annotated reference for ITT, Welch, FWL, CUPED, power, ratios, guardrails, sequential testing, ADEMP, DiD, SCM, RDD, IV, AIPW and DML.\n\n![Educational example: smaller detectable effects require more customers per arm](assets/power_vs_effect_size.svg)\n\nThis figure is a separate normal-approximation teaching example, not the fraud project's heavy-tailed power result.\n\n## Quick mathematical lookup
 
 | Concept | Formula | Units / diagnostic |
 |---|---|---|
