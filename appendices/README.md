@@ -2,7 +2,7 @@
 
 **Fraud-Control Experiment | Sileshi Temesgen Hirpa | December 2026**
 
-This is an **educational reference collection** attached to a reproducible synthetic fraud-policy experiment. The 13 appendices follow the titles, concepts, notation and teaching standard of the recovered \`SkyDive_Final_Continuation_Appendices_and_GitHub_Prompt.md\`. They **do not** modify the frozen trial, replace its primary ITT estimator, establish observational causal identification, or authorize deployment.
+This is an **educational reference collection** attached to a reproducible synthetic fraud-policy experiment. The 13 appendices follow the titles, concepts, notation and teaching standard of the recovered `SkyDive_Final_Continuation_Appendices_and_GitHub_Prompt.md`. They **do not** modify the frozen trial, replace its primary ITT estimator, establish observational causal identification, or authorize deployment.
 
 ## Navigate the 13 appendices
 
@@ -50,20 +50,20 @@ This is an **educational reference collection** attached to a reproducible synth
 
 ## Reproduce educational calculations
 
-\`\`\`bash
+```bash
 cd ~/Desktop/ASU/projects/fraud-control-experiment
 python appendices/examples/mastery_checks.py
-\`\`\`
+```
 
 The script requires NumPy and verifies eight deterministic synthetic computations. A reference run in the assistant's Python environment passed all eight checks. Re-run in the project's environment to establish local evidence. The script never accesses transactions, accounts or other customer records.
 
 The original project checks remain separate:
 
-\`\`\`bash
+```bash
 python -m unittest discover -s tests -v
 python scripts/build_report.py
 python scripts/export_report_html.py
-\`\`\`
+```
 
 The latest user-reported local unit suite had 29 tests: 27 passed and 2 skipped because Airflow was not installed. These are not interchangeable with the eight educational checks. The notebook and HTML read a tracked corrected sequential summary. Do not rerun the expensive principal simulation simply to read these appendices.
 
