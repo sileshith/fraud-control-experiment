@@ -40,6 +40,6 @@ Y_i^*=Y_i-\theta(X_i-\mu_X),\qquad
 
 **When not to use:** CUPED with a treatment-affected covariate, unstable preperiod provenance, or unsupported causal claims from an exploratory regression.
 
-**Practice:** run \`python appendices/examples/mastery_checks.py\` and inspect the FWL and CUPED checks.
+**Practice:** run `python appendices/examples/mastery_checks.py` and inspect the FWL and CUPED checks.
 
 **References:** [Deng et al., CUPED (2013)](https://ai.stanford.edu/~ronnyk/2013-02CUPEDImprovingSensitivityOfControlledExperiments.pdf), Lin (2013) DOI https://doi.org/10.1214/12-AOAS583; [project framework](../docs/mathematical_framework.md).
