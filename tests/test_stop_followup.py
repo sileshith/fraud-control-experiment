@@ -20,6 +20,17 @@ class StopFollowupTests(unittest.TestCase):
         self.assertFalse(rows[0]["after_stop"])
         self.assertEqual(classify.call_count, 1)
 
+    def test_no_decision_evaluates_all_three_looks(self):
+        with patch.object(followup, "classify", return_value=None) as classify, \
+             patch.object(followup, "chisquare", return_value=SimpleNamespace(pvalue=1.0)):
+            rows, result = followup.one(self.config, "AA", 9000)
+        self.assertEqual(result["status"], "OK")
+        self.assertEqual(result["decision"], "")
+        self.assertIsNone(result["stop_look"])
+        self.assertEqual([r["look"] for r in rows], [1, 2, 3])
+        self.assertTrue(all(not r["after_stop"] for r in rows))
+        self.assertEqual(classify.call_count, 3)
+
     def test_srm_invalid_is_non_action_before_estimation(self):
         with patch.object(followup, "chisquare", return_value=SimpleNamespace(pvalue=0.0)), patch.object(followup, "cuped") as estimate:
             rows, result = followup.one(self.config, "AA", 9000)
