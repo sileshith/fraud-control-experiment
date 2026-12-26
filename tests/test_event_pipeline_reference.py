@@ -15,8 +15,9 @@ T0 = datetime(2026, 1, 1, tzinfo=timezone.utc)
 SALT = "event-pipeline-fixture"
 def stamp(days):
     return (T0 + timedelta(days=days)).isoformat()
-def fixture():
+def fixture(balanced_preperiod=True):
     assignments, events, labels = [], [], []
+    arm_positions = {0: 0, 1: 0}
     for i in range(200):
         cid = f"fixture-{i:03d}"
         arm = int(int.from_bytes(hashlib.sha256((SALT + cid).encode()).digest(), "big") % 1000 < 500)
@@ -24,7 +25,9 @@ def fixture():
         def event(suffix, day, score, completed, revenue, assigned):
             events.append(dict(event_id=cid+suffix, customer_id=cid, occurred_at=stamp(day), score_percentile=score, card_not_present=True, completed=completed, revenue=revenue, assigned_arm=assigned))
         event("-old", -61, 89, False, 0, None)
-        for j in range(i % 3):
+        pre_count = arm_positions[arm] % 3 if balanced_preperiod else i % 3
+        arm_positions[arm] += 1
+        for j in range(pre_count):
             event(f"-pre{j}", -60+j, 89, True, 8, None)
         for j, day in enumerate((0, 1, 29)):
             fraud = j == 1 and i % 3 == 0
@@ -64,6 +67,17 @@ class EventPipelineReferenceTests(unittest.TestCase):
         self.assertFalse(result["decision_allowed"])
         means = pd.DataFrame(reference).groupby("assignment")["loss"].mean()
         self.assertAlmostEqual(result["baseline"]["delta"], means[1]-means[0])
+    def test_preperiod_imbalance_warning_blocks_analysis(self):
+        a, e, l = fixture(balanced_preperiod=False)
+        rows = reconcile(a, e, l, stamp(60), SALT)
+        config, _ = load_config(ROOT / "config/simulation.json")
+        config.update(salt=SALT, bootstrap_replicates=100)
+        result = analyze(pd.DataFrame(rows), config, len(a))
+        self.assertEqual(result["status"], "BLOCKED")
+        self.assertEqual(result["qa"]["status"], "WARN")
+        self.assertFalse(result["decision_allowed"])
+        self.assertTrue(any("pre-count balance" in warning for warning in result["qa"]["warnings"]))
+
     def test_immature_label_blocks_pipeline(self):
         a, e, l = fixture()
         l[0]["finalized_at"] = stamp(29)
