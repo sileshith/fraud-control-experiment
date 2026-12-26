@@ -25,5 +25,16 @@ class SimulatorTest(unittest.TestCase):
         np.testing.assert_array_equal(null.loss0, null.loss1)
         self.assertFalse(a.customer_id.equals(generate(c, 2000, rep=4)[0].customer_id))
 
+    def test_nested_occurrence_mechanism(self):
+        c, _ = load_config('config/simulation.json')
+        _, truth = generate(c, 20000, rep=3, reduction=0.2)
+        self.assertTrue((truth.loss1 <= truth.loss0).all())
+        positive = truth.loss1 > 0
+        self.assertTrue(positive.any())
+        np.testing.assert_array_equal(truth.loc[positive, 'loss1'], truth.loc[positive, 'loss0'])
+        self.assertTrue(((truth.loss0 > 0) & (truth.loss1 == 0)).any())
+        _, full = generate(c, 2000, rep=3, reduction=1)
+        self.assertTrue((full.loss1 == 0).all())
+
 if __name__ == "__main__":
     unittest.main()
