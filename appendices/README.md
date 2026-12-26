@@ -52,10 +52,12 @@ This is an **educational reference collection** attached to a reproducible synth
 
 ```bash
 cd ~/Desktop/ASU/projects/fraud-control-experiment
-python appendices/examples/mastery_checks.py
+bash appendices/run_mastery_audit.sh
 ```
 
-The script requires NumPy and verifies eight deterministic synthetic computations. A reference run in the assistant's Python environment passed all eight checks. Re-run in the project's environment to establish local evidence. The script never accesses transactions, accounts or other customer records.
+For calculations alone, run `python appendices/examples/mastery_checks.py`. The audit wrapper also runs nine appendix regression/navigation tests and checks relative Markdown links.
+
+The script requires NumPy and verifies eight deterministic synthetic computations. An equivalent draft was exercised in a Python environment. Run the published script and audit wrapper in the project's environment to establish evidence for this revision. The script never accesses transactions, accounts or other customer records.
 
 The original project checks remain separate:
 
