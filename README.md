@@ -26,3 +26,6 @@ Open `dashboard/index.html` locally for a scripted synthetic replay and test-onl
 
 ## Interim walkthrough
 See [presentation](docs/presentation.md) for the synthetic PPTX, rebuild instructions and inspection limits.
+## Validation and batch snapshot (2026-12-26)
+See [synthetic validation results](docs/validation_results_20261226.md) for the completed fixed-look matrix, retained replicate data, figure and Monte Carlo uncertainty. The sequential surrogate remains incomplete; guardrail and event-level gates remain open. The interim notebook and deck predate this snapshot and are not a current validation readout.
+See [Airflow batch runbook](docs/airflow_batch_runbook.md) for the isolated, manual synthetic DAG and local test evidence. It is not a live service or authorization system.

@@ -1,0 +1,57 @@
+{
+  "mode": "principal",
+  "requested_per_scenario": 1000,
+  "config_sha256": "0f19a7d5b0b2ca9357608f89a8ae9977b6ec70b1746f24799a08e825563cd353",
+  "git_commit": "61874d5d54f8069aadcdb1044d25991708eafdcb",
+  "dirty_paths": "",
+  "hashes": {
+    "config/simulation.json": "0f19a7d5b0b2ca9357608f89a8ae9977b6ec70b1746f24799a08e825563cd353",
+    "docs/simulation_protocol.md": "22b9f7b557f84dbc8f83f3384905f9519787089f59038972096da6ce8bb6aafc",
+    "scripts/simulate.py": "60dfe973e621b9634b9d7a7dc704e91afda89e8931cbcfd0cf59afec282f3d8c",
+    "scripts/estimators.py": "ce757dd604024032ba3d1a14e06610ac79df3b5d3e31d70a914844567c787337",
+    "scripts/validate_fixed_look.py": "483ea2be6eeb7fd33e4008fb20f463c937eaf0136689c41de0ab4cda6e35db86"
+  },
+  "python": "3.11.13",
+  "numpy": "1.26.4",
+  "pandas": "2.3.1",
+  "scipy": "1.16.0",
+  "elapsed_seconds": 1884.00537276268,
+  "scenarios": {
+    "null": {
+      "relative_loss_reduction": 0.0
+    },
+    "below": {
+      "relative_loss_reduction": 0.1
+    },
+    "mde": {},
+    "above": {
+      "relative_loss_reduction": 0.3
+    },
+    "weak-x": {
+      "pre_count_low": 20.0,
+      "pre_count_high": 20.0
+    },
+    "strong-x": {
+      "pre_count_low": 5.0,
+      "pre_count_high": 55.0
+    },
+    "sparse": {
+      "fraud_probability_low": 0.01,
+      "fraud_probability_high": 0.0333333333333333
+    },
+    "less-sparse": {
+      "fraud_probability_low": 0.04,
+      "fraud_probability_high": 0.1333333333333333
+    },
+    "heavy-tail": {
+      "loss_cv": 2.5
+    },
+    "half-n": {
+      "max_n": 37605
+    },
+    "double-n": {
+      "max_n": 150420
+    }
+  },
+  "decision_allowed": false
+}

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "head": "9148c5ac3f9c8463ba47da2523c118e0bc3f067b",
+    "hashes": {
+      "config/simulation.json": "0f19a7d5b0b2ca9357608f89a8ae9977b6ec70b1746f24799a08e825563cd353",
+      "scripts/simulate.py": "60dfe973e621b9634b9d7a7dc704e91afda89e8931cbcfd0cf59afec282f3d8c",
+      "scripts/estimators.py": "ce757dd604024032ba3d1a14e06610ac79df3b5d3e31d70a914844567c787337",
+      "scripts/validate_sequential.py": "ba6a8fa9a0c4212f7b6f0524f50042c9dfbdbb057ed98933bcc5280487a93ea4",
+      "docs/sequential_validation_protocol.md": "edbfb70f3dd29ae20a0da3f6d039e6c79722adf7e1b27707ce987a4ec7ae28ed"
+    },
+    "pilot": false,
+    "python": "3.11.13",
+    "numpy": "1.26.4",
+    "pandas": "2.3.1",
+    "scipy": "1.16.0",
+    "start_unix": 1798304493.301281,
+    "scope": "synthetic surrogate only; never a deployment decision",
+    "end_unix": 1798304883.987556
+  },
+  "state": "COMPLETE_WITH_ERRORS",
+  "completed": 2000
+}

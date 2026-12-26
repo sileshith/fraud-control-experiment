@@ -1,0 +1,25 @@
+{
+  "status": "COMPLETE",
+  "mode": "principal",
+  "commit": "61874d5d54f8069aadcdb1044d25991708eafdcb",
+  "hashes": {
+    "config/simulation.json": "0f19a7d5b0b2ca9357608f89a8ae9977b6ec70b1746f24799a08e825563cd353",
+    "docs/simulation_protocol.md": "22b9f7b557f84dbc8f83f3384905f9519787089f59038972096da6ce8bb6aafc",
+    "scripts/simulate.py": "60dfe973e621b9634b9d7a7dc704e91afda89e8931cbcfd0cf59afec282f3d8c",
+    "scripts/estimators.py": "ce757dd604024032ba3d1a14e06610ac79df3b5d3e31d70a914844567c787337",
+    "scripts/validate_fixed_look.py": "483ea2be6eeb7fd33e4008fb20f463c937eaf0136689c41de0ab4cda6e35db86"
+  },
+  "completed": [
+    "null",
+    "below",
+    "mde",
+    "above",
+    "weak-x",
+    "strong-x",
+    "sparse",
+    "less-sparse",
+    "heavy-tail",
+    "half-n",
+    "double-n"
+  ]
+}

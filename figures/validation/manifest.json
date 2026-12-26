@@ -1,0 +1,9 @@
+{
+  "source_run": "validation/principal_fixed_20261226",
+  "mode": "principal",
+  "source_sha256": {
+    "run_state.json": "b9d6679f568e86e5b76db48c5abc9d47c00688b1fe2fca814a9c7e530fff662e",
+    "summary.json": "d9bd78a85aecdcd52ef5ce6a34109e78e19a76437350d8e830786a004f3221ca"
+  },
+  "decision_allowed": false
+}
