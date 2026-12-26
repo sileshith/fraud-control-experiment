@@ -15,6 +15,10 @@ n_{\mathrm{arm}}\approx
 
 **Worked synthetic calculation:** \(\sigma=\$2\), target \(\delta=\$0.50\) per customer gives \(n_{\rm arm}=\lceil 2(1.95996+0.84162)^2(2)^2/(.5)^2\rceil=252\). This toy result is intentionally unrelated to the fraud project's heavy-tailed USD-loss variance. Run `python appendices/examples/mastery_checks.py` to verify the arithmetic.
 
+![Educational normal-approximation sample size decreases as detectable absolute effect increases](assets/power_vs_effect_size.svg)
+
+The chart uses the *toy* σ=$2 example above. It must not be read as the fraud experiment's rare-loss sample-size plan.
+
 ## B.2 Rare and skewed fraud losses
 
 If \(Y=IA\), where \(I\sim{\rm Bernoulli}(p)\) indicates any fraud loss, \(A\) is positive severity with mean \(\mu_A\), and severity has coefficient of variation \(CV_A\), then
