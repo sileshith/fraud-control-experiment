@@ -93,7 +93,7 @@ Here \(r\) is USD/attempt, not the primary USD/customer ITT. If treatment change
 
 **SRM:** In equal allocation with total \(N\), check assignment counts against \(N/2,N/2\) and independently reconcile roster, eligibility and logging. An SRM \(p\)-value is a diagnostic, not a specific root cause.
 
-**Guardrail G1 (completion):** if \(c_a\) is completed legitimate attempts and \(t_a\) attempted legitimate sessions in arm \(a\), define \(q_a=c_a/t_a\) with customer-aware variance. To pass the frozen guardrail the lower 95% bound on \(q_1-q_0\) must exceed \(-0.02\) **percentage points in fraction units**, namely -2.0 pp.
+**Guardrail G1 (completion):** if \(c_a\) is completed legitimate attempts and \(t_a\) attempted legitimate sessions in arm \(a\), define \(q_a=c_a/t_a\) with customer-aware variance. To pass the frozen guardrail the lower 95% bound on \(q_1-q_0\) must exceed \(-0.02\) in **proportion units**, equivalent to -2.0 percentage points.
 
 **Guardrail G2 (relative revenue):** \(r_{\rm rev}=\bar R_1/\bar R_0-1\) with a positive control revenue mean. The lower 95% bound must exceed \(-0.02\), meaning a -2% *relative* margin. The two numerical \(-0.02\) thresholds are different economic quantities because the metrics differ.
 
