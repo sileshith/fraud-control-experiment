@@ -46,6 +46,20 @@ A first follow-up was superseded after a stopping-loop defect caused premature e
 
 The 20-slide presentation combines experimental design, synthetic data and quality checks, fixed-look results, the corrected sequential follow-up, harm and guardrail scenarios, architecture, reproducibility and limitations. It uses a warm visual theme and distinguishes completed synthetic validation from unverified real-world effectiveness. The presentation is an educational portfolio artifact, not a deployment recommendation.
 
+## Advanced statistical and causal inference mastery reference
+
+**[Read the complete 13-appendix mastery guide](appendices/README.md)**, covering the notation, formulas, identification assumptions, worked fraud-related examples, diagnostics, limitations and interview explanations for experimental and observational methods. The [glossary and causal foundations](appendices/A_acronyms_causal_foundations.md) define ITT, ATE, MDE, CUPED, SRM, FWL, AIPW, DML, ADEMP and other abbreviations. The [tested educational Python examples](appendices/examples/mastery_checks.py) demonstrate FWL, CUPED, ratio delta variance, power, Monte Carlo error, AIPW, DML and multiple testing.
+
+The appendices include dedicated chapters on power, randomized inference, integrity and multiple testing, sequential monitoring, ADEMP, interference, DiD/SCM/RDD/IV, propensity scores, double/debiased machine learning, industry interviewing and employer transfer. **Educational examples and proposed observational alternatives are labeled separately from the project’s implemented and validated synthetic experiment.** No appendix overrides the frozen preregistration or authorizes deployment.
+
+Reproduce the educational checks from the repository root:
+
+```bash
+python appendices/examples/mastery_checks.py
+```
+
+The [terminal-ready follow-up prompt](appendices/TERMINAL_MASTER_PROMPT.md) is also retained as an auditable checklist for further independent review.
+
 ## Architecture and workflow
 
 The aggregate simulator and the hand-calculated event fixture are separate; the fixture is not the source of the aggregate runs. The dashboard is an offline snapshot and replay, not a hosted service. The dotted line denotes separate batch orchestration, not immediate verification.
