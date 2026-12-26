@@ -34,4 +34,4 @@
 
 **When not to use:** choosing an observational identification strategy solely to recover a desired sign from a failed or blocked randomized analysis.
 
-**Primary/foundational reading:** Abadie, Diamond and Hainmueller (2010), *JASA*, DOI https://doi.org/10.1198/jasa.2009.ap08746; Imbens and Lemieux (2008), *Journal of Econometrics*, DOI https://doi.org/10.1016/j.jeconom.2007.05.001; [project literature review](../docs/literature_review.md). Consult foundational DiD/IV sources and modern staggered-adoption methods before applying to real data.
+**Primary/foundational reading:** Abadie, Diamond and Hainmueller (2010), *JASA*, DOI https://doi.org/10.1198/jasa.2009.ap08746 (SCM); Imbens and Lemieux (2008), *Journal of Econometrics*, DOI https://doi.org/10.1016/j.jeconom.2007.05.001 (RDD); Callaway and Sant’Anna (2021), *Journal of Econometrics* 225:200–230, DOI https://doi.org/10.1016/j.jeconom.2020.12.001 (staggered DiD); Angrist, Imbens and Rubin (1996), *JASA* 91:444–455, DOI https://doi.org/10.2307/2291629 (IV and noncompliance); [project literature review](../docs/literature_review.md).
