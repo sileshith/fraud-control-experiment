@@ -51,7 +51,7 @@ def one(c, scenario, rep):
                 decision = classify(z, boundary, g1, g2, look)
                 if decision is not None:
                     result.update(decision=decision, stop_look=look)
-                break
+                    break
         result['status'] = 'OK'
     except Exception as exc:
         result['error'] = repr(exc)
