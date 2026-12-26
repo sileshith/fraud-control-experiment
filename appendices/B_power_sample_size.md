@@ -13,7 +13,7 @@ n_{\mathrm{arm}}\approx
 
 \(n_{\mathrm{arm}}\) is enrolled **customers per arm**. \(\alpha\) is the nominal two-sided Type I error, \(1-\beta\) statistical power, \(\sigma\) customer-level outcome standard deviation (USD/customer), and \(\delta>0\) an absolute mean difference (USD/customer). \(z_p\) is the standard-normal \(p\)-quantile. With \(\alpha=.05\), power .80, the leading factor is about 15.70, often rounded to \(16\sigma^2/\delta^2\). This is not a universal requirement for ratios, delayed outcomes, unequal variances, dependent transactions, or group-sequential looks.
 
-**Worked synthetic calculation:** \(\sigma=\$2\), target \(\delta=\$0.50\) per customer gives \(n_{\rm arm}=\lceil 2(1.95996+0.84162)^2(2)^2/(.5)^2\rceil=252\). This toy result is intentionally unrelated to the fraud project's heavy-tailed USD-loss variance. Run \`python appendices/examples/mastery_checks.py\` to verify the arithmetic.
+**Worked synthetic calculation:** \(\sigma=\$2\), target \(\delta=\$0.50\) per customer gives \(n_{\rm arm}=\lceil 2(1.95996+0.84162)^2(2)^2/(.5)^2\rceil=252\). This toy result is intentionally unrelated to the fraud project's heavy-tailed USD-loss variance. Run `python appendices/examples/mastery_checks.py` to verify the arithmetic.
 
 ## B.2 Rare and skewed fraud losses
 
