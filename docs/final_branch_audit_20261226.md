@@ -27,3 +27,7 @@ The notebook generator reads `validation/stop_followup_corrected_20261226/summar
 ## Merge gate
 
 **HOLD for evidence reproducibility**, not for failed research. Preserve `main`. After tracking corrected summary/provenance, rerun the notebook/HTML build and tests from a clean checkout, check chart consistency, review the original PowerPoint's local modifications, and verify the final branch diff. Only then request explicit approval for the merge.
+
+## Follow-up, 2026-12-26
+
+The user committed and pushed the corrected `summary.json` and `run_state.json` at `results/stop_followup_corrected_20261226/` (commit `8c57937`). Direct GitHub inspection confirmed 3,000 COMPLETE requested runs, eight SRM-invalid and zero errors, with preserved exact binomial Monte Carlo intervals and the original simulation commit and input hashes in `run_state.json`. The report generator was subsequently updated to require the **tracked** summary and provenance, and the README now links to those files. This addresses the missing-evidence path in the source code. Clean-clone execution, fresh HTML regeneration, and local tests **have not yet been rerun after the generator change**; those verification gates remain open before a merge into `main`.
