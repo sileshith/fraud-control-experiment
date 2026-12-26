@@ -1,0 +1,10 @@
+# Synthetic aggregate QA
+
+`scripts/qa.py` checks the strict observable schema, unique nonempty customer IDs, expected enrolled count supplied independently, finite numeric values and count bounds, nonnegative loss/revenue, deterministic salted SHA assignment, and exact-binomial SRM for this pseudo-Bernoulli allocation (block at p < 0.001). An undefined or absolute pre-count SMD > 0.1 is a warning, not proof of randomization failure. Schema extras, including proposed post-treatment and latent truth fields, fail closed. JSON and Markdown outputs include input and config hashes; FAIL exits nonzero. All outputs set `decision_allowed: false`.
+
+Example: `python scripts/qa.py --input data/synthetic/observed.csv --expected-n 8000 --json outputs/qa.json --summary outputs/qa.md`. The demonstration input passed aggregate checks (3,997 treatment, 4,003 control); this is synthetic data, not evidence for a real experiment.
+
+`python -m unittest discover -s tests -v` exercises clean data and controlled missing row, duplicate ID, differential missing outcome, wrong assignment, SRM, contaminated extra covariate, latent truth, negative loss, invalid type/count, schema drift and count mismatch. Three tests passed on 2026-12-26 (one pandas future warning). This is not exhaustive.
+
+## Limits and required real-data gates
+Expected count is a caller assertion, not an independent roster join. Aggregate rows cannot establish first eligibility, timing/maturity, event logging, source completeness, joins, covariate provenance or absence of contamination disguised as `pre_count`. No real-event, roster or outcome reconciliation is implemented. Hash assignment is deterministic, not proof of a randomized deployed system. WARN requires investigation; PASS only means the implemented checks passed. Before a real decision, independently reconcile enrolled roster, assignments, exposure and mature outcomes and verify temporal lineage, then validate the analysis and monitoring plan. The QA layer does not authorize a headline or intervention.

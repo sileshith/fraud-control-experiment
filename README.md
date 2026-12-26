@@ -12,3 +12,7 @@ All results from this project will be results **in simulation, under stated assu
 Builds on the prior project `payments-risk-monitoring-fraud-detection` (fraud prevalence, 30-day label delay, review budgets, and the day-block bootstrap idea), which is cited, not re-claimed.
 
 Sequential design: group-sequential with O'Brien–Fleming-type spending. An always-valid mSPRT was considered and not chosen, because outcomes arrive in 30-day-lagged batches.
+
+## Literature and benchmark references
+
+See [literature review](docs/literature_review.md) for sources, verified scope, applicability and limitations.
