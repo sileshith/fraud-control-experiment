@@ -38,6 +38,6 @@ If treatment reduces checkout attempts, a loss-per-attempt contrast has a **trea
 
 **Interview trap:** “Completion went from 94% to 92%, a 2% decline” is ambiguous. The difference is \(-2\) **percentage points** and about \(-2.13\%\) relative.
 
-**Practice:** \`python appendices/examples/mastery_checks.py\` verifies \(\sum Y/\sum X\) equals \(\bar Y/\bar X\) and produces a positive delta-method SE on synthetic customer aggregates.
+**Practice:** `python appendices/examples/mastery_checks.py` verifies \(\sum Y/\sum X\) equals \(\bar Y/\bar X\) and produces a positive delta-method SE on synthetic customer aggregates.
 
 **References:** [project estimators](../scripts/estimators.py); [analysis addendum](../docs/analysis_plan_addendum.md); Deng et al. (2013) cited in [literature review](../docs/literature_review.md).
