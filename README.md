@@ -37,3 +37,5 @@ See the [local interim handoff](docs/handoff_20261226.md) for the artifact map, 
 ## Event reconciliation fixture
 
 See [synthetic fixture](docs/event_reconciliation_fixture.md). It tests supplied-record checks only; it does not reconcile the aggregate simulation or clear the event-level decision gate.
+
+Exploratory synthetic economic arithmetic: [docs/economic_sensitivity.md](docs/economic_sensitivity.md). It is not a profit estimate or decision rule.
