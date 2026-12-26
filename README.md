@@ -38,6 +38,14 @@ The figure uses 1,000 replicates per scenario. Bias bars are 1.96 Monte Carlo st
 
 A first follow-up was superseded after a stopping-loop defect caused premature exit at the first look. The corrected loop and regression test address that defect. Neither this comparison nor the fixed-look validation establishes full sequential error control, realistic label maturity, independently reconciled event provenance or real-world deployment readiness. See the [executed notebook](reports/fraud_experiment_interim.ipynb) and [HTML report](reports/fraud_experiment_interim.html) for the detailed chart with Monte Carlo intervals and methodology.
 
+## Final presentation
+
+**[Download the completed technical walkthrough (PowerPoint)](presentations/fraud_control_merged_warm_polished_Sileshi_Hirpa_Dec_2026.pptx)**
+
+**Author:** Sileshi Temesgen Hirpa · **Completed:** December 2026
+
+The 20-slide presentation combines experimental design, synthetic data and quality checks, fixed-look results, the corrected sequential follow-up, harm and guardrail scenarios, architecture, reproducibility and limitations. It uses a warm visual theme and distinguishes completed synthetic validation from unverified real-world effectiveness. The presentation is an educational portfolio artifact, not a deployment recommendation.
+
 ## Architecture and workflow
 
 The aggregate simulator and the hand-calculated event fixture are separate; the fixture is not the source of the aggregate runs. The dashboard is an offline snapshot and replay, not a hosted service. The dotted line denotes separate batch orchestration, not immediate verification.
