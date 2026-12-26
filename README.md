@@ -16,3 +16,7 @@ Sequential design: group-sequential with O'Brien–Fleming-type spending. An alw
 ## Literature and benchmark references
 
 See [literature review](docs/literature_review.md) for sources, verified scope, applicability and limitations.
+
+## Interim synthetic report
+`reports/fraud_experiment_interim.ipynb` is an executed local snapshot, with a readable HTML export and figure data in `reports/`. It is synthetic and descriptive, not a decision or deployment recommendation. It runs the existing smoke pipeline using a fresh temporary output directory. To rebuild from the repository root with installed notebook dependencies: `python scripts/build_report.py`; to export: `jupyter nbconvert --to html reports/fraud_experiment_interim.ipynb`.
+The notebook starts a fresh kernel but its recorded run used the existing local environment, not a verified clean installation. The HTML export warned that three image outputs lack alternative text; the plots have nearby tables and text, but accessibility remains to be improved. Full event-level QA, sequential/guardrail operating characteristics, a locked clean rerun, operations demo and presentation remain open.
