@@ -4,6 +4,7 @@ set -eu
 out=${1:?Supply a new output directory}
 py=${PYTHON:-python3}
 start=$(date +%s)
+mkdir -p "$(dirname "$out")"
 mkdir "$out"
 "$py" scripts/simulate.py --n 8000 --observed "$out/observed.csv" --truth "$out/truth.csv" --metadata "$out/generation.json" > "$out/run.log" 2>&1
 "$py" scripts/qa.py --input "$out/observed.csv" --expected-n 8000 --json "$out/qa.json" --summary "$out/qa.md" >> "$out/run.log" 2>&1
