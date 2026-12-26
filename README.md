@@ -55,8 +55,10 @@ The appendices include dedicated chapters on power, randomized inference, integr
 Reproduce the educational checks from the repository root:
 
 ```bash
-python appendices/examples/mastery_checks.py
+bash appendices/run_mastery_audit.sh
 ```
+
+For the eight calculations without the additional tests and Markdown-link checks, run `python appendices/examples/mastery_checks.py`.
 
 The [terminal-ready follow-up prompt](appendices/TERMINAL_MASTER_PROMPT.md) is also retained as an auditable checklist for further independent review.
 
