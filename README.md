@@ -33,3 +33,7 @@ See [synthetic validation results](docs/validation_results_20261226.md) for the 
 See [Airflow batch runbook](docs/airflow_batch_runbook.md) for the isolated, manual synthetic DAG and local test evidence. It is not a live service or authorization system.
 
 See the [local interim handoff](docs/handoff_20261226.md) for the artifact map, verification evidence and open gates.
+
+## Event reconciliation fixture
+
+See [synthetic fixture](docs/event_reconciliation_fixture.md). It tests supplied-record checks only; it does not reconcile the aggregate simulation or clear the event-level decision gate.
