@@ -6,7 +6,7 @@ A synthetic customer-randomized study of step-up verification for medium-risk ca
 
 **Business question.** Could step-up verification reduce fraud loss without unacceptable friction or revenue loss? The frozen design randomizes customers to control or verification, measures loss per enrolled customer, and uses completion and revenue as guardrails. The data and operational replay are synthetic; no customer experiment or rollout is represented here.
 
-In the retained fixed-look simulation, 1,000 replicates per scenario produced no estimator failures. Under the null, rejection was 4.4% for Welch and 4.3% for pooled CUPED; under the modeled 20% loss reduction it was 84.1% and 84.0%, respectively. These are simulation operating characteristics, not observed fraud savings. The separate sequential surrogate retained three SRM-invalid runs per scenario and remains incomplete. **Recommendation: do not make an operational ship decision from this evidence.** Event-level provenance, the full sequential rule and joint guardrails require validation and independent review.
+In the retained fixed-look simulation, 1,000 replicates per scenario produced no estimator failures. Under the null, rejection was 4.4% for Welch and 4.3% for pooled CUPED; under the modeled 20% loss reduction it was 84.1% and 84.0%, respectively. These are simulation operating characteristics, not observed fraud savings. The historical sequential surrogate retained three SRM-invalid runs per scenario and remains incomplete. A corrected stopping-rule follow-up completed 1,000 requested replicates in each of A/A, MDE and HARM scenarios, retaining SRM-invalid runs as non-actions. **Recommendation: do not make an operational ship decision from this evidence.** Event-level provenance, the full sequential rule and joint guardrails require validation and independent review.
 
 ## Evidence at a glance
 
@@ -20,6 +20,23 @@ In the retained fixed-look simulation, 1,000 replicates per scenario produced no
 ![Fixed-look synthetic validation across 11 scenarios: bias, coverage and rejection with Monte Carlo uncertainty](figures/validation/validation.png)
 
 The figure uses 1,000 replicates per scenario. Bias bars are 1.96 Monte Carlo standard errors; coverage and rejection bars are exact 95% binomial Monte Carlo intervals. See [retained results and limitations](docs/validation_results_20261226.md), [replicates](results/fixed_20261226/) and [SRM diagnostic](docs/sequential_srm_diagnostic_20261226.md).
+
+## Sequential validation: historical versus corrected
+
+![Blue and green grouped bar chart comparing A/A crossing, MDE crossing and MDE SHIP in the incomplete original surrogate and corrected synthetic follow-up](docs/assets/sequential_validation_comparison.svg)
+
+| Simulated metric | Original surrogate | Corrected follow-up |
+|---|---:|---:|
+| A/A boundary crossing | 4.91% | 4.80% |
+| A/A SHIP | 2.61% | 2.30% |
+| MDE boundary crossing | 83.35% | 83.50% |
+| MDE SHIP | 82.95% | 83.10% |
+| HARM scenario SHIP | Not tested | 0.00% |
+| HARM classification | Not tested | 100.00% |
+
+**Interpretation.** A/A measures behavior when no loss-reduction effect is simulated. MDE measures detection under the assumed effect, not observed fraud savings. A boundary crossing does not automatically imply SHIP, which also requires modeled guardrails. The HARM scenario deliberately reduces legitimate completion and is a narrow stress test. The corrected follow-up completed 3,000 requested simulations, with four SRM-invalid runs in A/A, four in MDE and none in HARM, and no runtime errors. The historical surrogate is incomplete and uses valid-only denominators (997 per scenario), while corrected rates use all 1,000 requested runs per scenario, treating SRM-invalid runs as non-actions. Accordingly, comparisons are descriptive, not paired tests of an identical procedure.
+
+A first follow-up was superseded after a stopping-loop defect caused premature exit at the first look. The corrected loop and regression test address that defect. Neither this comparison nor the fixed-look validation establishes full sequential error control, realistic label maturity, independently reconciled event provenance or real-world deployment readiness. See the [executed notebook](reports/fraud_experiment_interim.ipynb) and [HTML report](reports/fraud_experiment_interim.html) for the detailed chart with Monte Carlo intervals and methodology.
 
 ## Architecture and workflow
 
