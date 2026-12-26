@@ -31,3 +31,5 @@ See [presentation](docs/presentation.md) for the synthetic PPTX, rebuild instruc
 ## Validation and batch snapshot (2026-12-26)
 See [synthetic validation results](docs/validation_results_20261226.md) for the completed fixed-look matrix, retained replicate data, figure and Monte Carlo uncertainty. The sequential surrogate remains incomplete; guardrail and event-level gates remain open. The refreshed interim notebook and deck include this dated snapshot; neither is a sequential decision or a current production readout.
 See [Airflow batch runbook](docs/airflow_batch_runbook.md) for the isolated, manual synthetic DAG and local test evidence. It is not a live service or authorization system.
+
+See the [local interim handoff](docs/handoff_20261226.md) for the artifact map, verification evidence and open gates.
