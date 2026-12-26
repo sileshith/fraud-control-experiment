@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "head": "445fa96449b3a141c38febf39152209a3555eb51",
+    "hashes": {
+      "config/simulation.json": "0f19a7d5b0b2ca9357608f89a8ae9977b6ec70b1746f24799a08e825563cd353",
+      "scripts/simulate.py": "60dfe973e621b9634b9d7a7dc704e91afda89e8931cbcfd0cf59afec282f3d8c",
+      "scripts/estimators.py": "ce757dd604024032ba3d1a14e06610ac79df3b5d3e31d70a914844567c787337",
+      "scripts/validate_stop_followup.py": "c9d16b2a83bda1213348768846771079061c9ead46841a1e0f456ba994371878",
+      "docs/sequential_stop_followup_protocol.md": "14b94b55ddcd120e4e12498d81fdccb452c0020f746e682ed4a0f018c7367417"
+    },
+    "pilot": false,
+    "python": "3.11.13",
+    "numpy": "1.26.4",
+    "pandas": "2.3.1",
+    "scipy": "1.16.0",
+    "start_unix": 1798312091.215656,
+    "scope": "synthetic surrogate only; never a deployment decision",
+    "end_unix": 1798312588.984884
+  },
+  "state": "COMPLETE",
+  "completed": 3000
+}
