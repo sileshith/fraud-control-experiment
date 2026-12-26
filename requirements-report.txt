@@ -1,0 +1,7 @@
+# Direct versions observed in the local report/deck build; not a transitive lock.
+-r requirements.txt
+nbformat==5.10.4
+nbclient==0.10.2
+ipykernel==6.29.5
+nbconvert==7.16.6
+python-pptx==1.0.2

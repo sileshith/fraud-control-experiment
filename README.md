@@ -18,8 +18,10 @@ Sequential design: group-sequential with O'Brien–Fleming-type spending. An alw
 See [literature review](docs/literature_review.md) for sources, verified scope, applicability and limitations.
 
 ## Interim synthetic report
+
+Direct build dependencies observed locally are recorded in `requirements-report.txt` alongside `requirements.txt`. These pins are not a transitive lock and a clean installation remains unverified.
 `reports/fraud_experiment_interim.ipynb` is an executed local snapshot, with a readable HTML export and figure data in `reports/`. It is synthetic and descriptive, not a decision or deployment recommendation. It runs the existing smoke pipeline using a fresh temporary output directory. To rebuild from the repository root with installed notebook dependencies: `python scripts/build_report.py`; to export: `jupyter nbconvert --to html reports/fraud_experiment_interim.ipynb`.
-The notebook starts a fresh kernel but its recorded run used the existing local environment, not a verified clean installation. The HTML export warned that three image outputs lack alternative text; the plots have nearby tables and text, but accessibility remains to be improved. Full event-level QA, sequential/guardrail operating characteristics, a locked clean rerun, operations demo and presentation are interim prototypes, not production-ready.
+The notebook starts a fresh kernel but its recorded run used the existing local environment, not a verified clean installation. The HTML export warned that four image outputs lack alternative text; the plots have nearby tables and text, but accessibility remains to be improved. Full event-level QA, sequential/guardrail operating characteristics, a locked clean rerun, operations demo and presentation are interim prototypes, not production-ready.
 
 ## Offline operations prototype
 Open `dashboard/index.html` locally for a scripted synthetic replay and test-only verification workflow. It makes no deployment or fraud-classification claim. See [scope and manual smoke](docs/operations_demo.md).
@@ -27,5 +29,5 @@ Open `dashboard/index.html` locally for a scripted synthetic replay and test-onl
 ## Interim walkthrough
 See [presentation](docs/presentation.md) for the synthetic PPTX, rebuild instructions and inspection limits.
 ## Validation and batch snapshot (2026-12-26)
-See [synthetic validation results](docs/validation_results_20261226.md) for the completed fixed-look matrix, retained replicate data, figure and Monte Carlo uncertainty. The sequential surrogate remains incomplete; guardrail and event-level gates remain open. The interim notebook and deck predate this snapshot and are not a current validation readout.
+See [synthetic validation results](docs/validation_results_20261226.md) for the completed fixed-look matrix, retained replicate data, figure and Monte Carlo uncertainty. The sequential surrogate remains incomplete; guardrail and event-level gates remain open. The refreshed interim notebook and deck include this dated snapshot; neither is a sequential decision or a current production readout.
 See [Airflow batch runbook](docs/airflow_batch_runbook.md) for the isolated, manual synthetic DAG and local test evidence. It is not a live service or authorization system.
