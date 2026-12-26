@@ -6,9 +6,9 @@
 
 From the repository root:
 
-\`\`\`bash
+```bash
 python appendices/examples/mastery_checks.py
-\`\`\`
+```
 
 The script uses fixed seeds and **synthetic inputs only**. It tests eight self-contained mathematical or computational behaviors:
 
@@ -27,7 +27,7 @@ The script validates numerical properties, not broad estimator inference or data
 
 ## M.2 Small SQL pattern for event maturity (illustrative)
 
-\`\`\`sql
+```sql
 -- Illustrative schema only: adapt names and timestamp semantics before use.
 -- 30-day exposure followed by 30-day label maturity.
 SELECT
@@ -40,7 +40,7 @@ WHERE event_at >= enrolled_at
   AND event_at < enrolled_at + INTERVAL '30 day'
   AND enrolled_at + INTERVAL '60 day' <= :analysis_cutoff
 GROUP BY customer_id, assignment_arm;
-\`\`\`
+```
 
 **Caution:** This demonstration assumes final chargebacks and customer-level eligibility have already been independently reconciled. It does not handle unresolved labels, late corrections, deduplication or all database dialects. A real adapter must not quietly treat immature losses as zero.
 
@@ -58,9 +58,9 @@ GROUP BY customer_id, assignment_arm;
 
 ## M.4 Reproduction and integrity
 
-- **Primary suite:** \`python -m unittest discover -s tests -v\`; latest user-reported local run: 29 tests discovered, 27 passed, 2 skipped (Airflow missing).
-- **Synthetic demo:** \`make demo\`, subject to the repository's output collision safeguards and dependencies.
-- **Notebook:** \`python scripts/build_report.py && python scripts/export_report_html.py\`; the generator must read **tracked** corrected results in [results](../results/stop_followup_corrected_20261226/).
+- **Primary suite:** `python -m unittest discover -s tests -v`; latest user-reported local run: 29 tests discovered, 27 passed, 2 skipped (Airflow missing).
+- **Synthetic demo:** `make demo`, subject to the repository's output collision safeguards and dependencies.
+- **Notebook:** `python scripts/build_report.py && python scripts/export_report_html.py`; the generator must read **tracked** corrected results in [results](../results/stop_followup_corrected_20261226/).
 - **Raw principal simulation:** should **not** be rerun solely to exercise educational examples. Preserve original failures and result provenance.
 - **Limits:** a clean isolated macOS/Linux install, full Airflow scheduler, real operational application, external verification and production rollout have not been certified.
 
