@@ -9,3 +9,11 @@ The displayed counts are hard-coded to the interim snapshot; rebuilding the repo
 
 ## Boundary and filter follow-up (2026-12-26)
 A manual isolated Chrome incognito replay found an off-by-one expiry boundary; the prototype now expires a requested mock at the second additional replay step, not one step later. With TEST-001 requested at step 1, it remained requested at step 2 and was expired at step 3. Reissuing at step 3 displayed expiry at step 5; a mock response then moved it to verified evidence and disabled the response button. After replay reached step 8, choosing Data quality showed only E03. These are manual observations, not automated browser, security, concurrency or end-to-end production tests. No real message, identity, credential or customer data was involved.
+
+## Operational scope and remaining limitations
+
+The dashboard is an offline synthetic replay. It is not a live
+authentication, fraud classification or customer messaging service.
+Comprehensive browser compatibility, accessibility, security,
+concurrency and production audit-storage validation have not been
+established. No operational ship decision or deployment is authorized.

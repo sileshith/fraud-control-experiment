@@ -11,3 +11,30 @@ The independent surrogate attempted 1,000 null and 1,000 MDE replicates. Each sc
 Bootstrap coverage, guardrail operating characteristics and the full sequential rule have not been validated. Event-level eligibility, timing, maturity, assignment-roster reconciliation and real-data provenance are not established. Synthetic aggregate QA and the toy classifier cannot replace these gates. The simulator assumes eligible, mature rows; no headline, shipping or hold decision follows from this snapshot.
 
 See the [retained SRM diagnostic](sequential_srm_diagnostic_20261226.md) for reproduced counts, post-stop ambiguity and crossing bounds; the gate remains blocked.
+
+## Corrected sequential follow-up and interpretation
+
+The historical sequential surrogate remains incomplete and reports
+valid-only denominators. An initial follow-up was superseded after a
+control-flow defect caused premature exit at the first look when no
+stopping decision had been reached.
+
+The corrected follow-up completed 3,000 requested synthetic runs,
+retaining eight sample-ratio-mismatch invalid runs and zero runtime
+errors. Invalid runs are treated as non-actions under the documented
+follow-up protocol.
+
+The tracked summary and run provenance are available in
+[corrected sequential results](../results/stop_followup_corrected_20261226/).
+The report generator requires the retained corrected evidence.
+
+The HARM scenario is a deliberately constructed stress test.
+Its classification results do not establish universal harm detection.
+
+Bootstrap coverage, full repeated-look joint guardrail calibration,
+independent event-level provenance, exposure reconciliation and
+realistic label maturity remain unestablished.
+
+These findings describe synthetic operating characteristics only.
+No observed customer effect, real fraud savings, operational ship
+decision or deployment authorization is established.

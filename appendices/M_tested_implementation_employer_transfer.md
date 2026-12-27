@@ -66,4 +66,4 @@ GROUP BY customer_id, assignment_arm;
 
 **Interview explanation:** “I built reproducible, customer-level synthetic experimentation with integrity gates, validated the specified generator under fixed-look and corrected stopping-rule simulations, and documented causal inference alternatives as independently labeled educational demonstrations.”
 
-**References:** [implementation provenance](../docs/final_branch_audit_20261226.md), [synthetic run summary](../results/stop_followup_corrected_20261226/summary.json), [estimator tests](../tests/test_estimators.py), [original design](../docs/preregistration.md).
+**References:** [implementation and verification evidence](../docs/automation_and_verification.md), [synthetic run summary](../results/stop_followup_corrected_20261226/summary.json), [estimator tests](../tests/test_estimators.py), [original design](../docs/preregistration.md).

@@ -2,7 +2,7 @@
 
 **Fraud-Control Experiment | Sileshi Temesgen Hirpa | December 2026**
 
-This is an **educational reference collection** attached to a reproducible synthetic fraud-policy experiment. The 13 appendices follow the titles, concepts, notation and teaching standard of the recovered `SkyDive_Final_Continuation_Appendices_and_GitHub_Prompt.md`. They **do not** modify the frozen trial, replace its primary ITT estimator, establish observational causal identification, or authorize deployment.
+This is an **educational reference collection** attached to a reproducible synthetic fraud-policy experiment. The 13 appendices provide mathematical foundations, worked examples, computational checks and practical interpretation. They **do not** modify the frozen trial, replace its primary ITT estimator, establish observational causal identification, or authorize deployment.
 
 ## Navigate the 13 appendices
 
@@ -71,7 +71,7 @@ A [GitHub Actions run on Ubuntu/Python 3.11](https://github.com/sileshith/fraud-
 
 ## References and scientific boundaries
 
-- [Frozen preregistration](../docs/preregistration.md), [mathematical framework](../docs/mathematical_framework.md), [ADEMP simulation protocol](../docs/simulation_protocol.md), [corrected sequential results](../results/stop_followup_corrected_20261226/summary.json), [final branch audit](../docs/final_branch_audit_20261226.md).
+- [Frozen preregistration](../docs/preregistration.md), [mathematical framework](../docs/mathematical_framework.md), [ADEMP simulation protocol](../docs/simulation_protocol.md), [corrected sequential results](../results/stop_followup_corrected_20261226/summary.json), [implementation and verification evidence](../docs/automation_and_verification.md).
 - Morris, White and Crowther (2019), *Statistics in Medicine* 38:2074–2102, https://doi.org/10.1002/sim.8086.
 - Rosenbaum and Rubin (1983), *Biometrika* 70:41–55, https://doi.org/10.1093/biomet/70.1.41.
 - Chernozhukov et al. (2018), *The Econometrics Journal* 21:C1–C68, https://doi.org/10.1111/ectj.12097.

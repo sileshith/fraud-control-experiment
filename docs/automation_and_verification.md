@@ -46,3 +46,28 @@ The README, executed notebook, presentation and offline dashboard were checked f
 Publication screening was targeted, not exhaustive: reachable text history was searched for selected private-key, AWS, GitHub and Slack token signatures, email addresses and local user paths; no matches were found by those patterns. Six PNG and two PPTX blobs in reachable history were checked for those patterns in image metadata and PPTX XML/relationships; no matches or external PPTX relationships were found. The PDF metadata identified Matplotlib. The Git author/committer email matched the account's publicly displayed profile email. Dedicated secret scanners were unavailable; these checks do not prove absence of all private or restricted material.
 
 The generated HTML's third-party notices are in `docs/third_party_licenses/`. No project-wide license has been selected, and the notices are not a complete transitive dependency audit. The frozen preregistration and retained validation evidence were not changed by this release-preparation check.
+
+## Public portfolio verification record
+
+The published report and educational appendices were verified on
+December 26, 2026.
+
+- GitHub Actions on Ubuntu and Python 3.11 reported 38 unit tests,
+  with 36 passing and two Airflow-dependent tests skipped.
+- All nine appendix regression tests passed.
+- Eight deterministic educational calculations passed locally.
+- All 87 relative appendix reference links resolved.
+- The executed notebook and HTML report were rebuilt successfully
+  with appendix navigation and six image descriptions.
+- The final report publication commit was `c46bcc8`.
+- The existing macOS environment and GitHub CI provide reproducibility
+  evidence, but do not certify a fully isolated, locked installation
+  across platforms.
+- Separate Airflow CLI testing does not establish scheduler reliability
+  or production deployment readiness.
+
+CI evidence:
+https://github.com/sileshith/fraud-control-experiment/actions/runs/52021033361
+
+All data and operational demonstrations are synthetic.
+No operational ship decision or deployment is authorized.

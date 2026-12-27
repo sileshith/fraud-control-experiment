@@ -1,8 +1,36 @@
-# Fraud-control experiment
+# Fraud-Control Experiment
 
-A synthetic customer-randomized study of step-up verification for medium-risk card-not-present payments.
+**A/B Testing · Causal Inference · Statistical Simulation · Python**
 
-## Executive summary
+**Author:** Sileshi Temesgen Hirpa | December 2026
+
+### Business question
+
+Can additional payment verification reduce fraud losses without driving away legitimate customers or reducing revenue?
+
+### Approach
+
+I designed a customer-randomized A/B testing framework with fraud loss as the primary metric and checkout completion and revenue as business safeguards. The project combines statistical power analysis, CUPED variance reduction, sequential testing, data quality checks, automated testing and an offline monitoring dashboard.
+
+### Key synthetic findings
+
+| Validation measure | Result |
+|---|---:|
+| Fixed-look simulation replicates | 11,000 |
+| Corrected sequential simulation replicates | 3,000 |
+| No-effect sequential boundary crossing | 4.80% |
+| Detection under a modeled 20% fraud-loss reduction | 83.50% |
+| Harm classification in a deliberately adverse scenario | 100.00% |
+
+The corrected sequential simulation retained eight SRM-invalid runs and recorded no runtime errors.
+
+**Research limitation:** All data and results are synthetic. These findings evaluate statistical methods under specified assumptions and do not establish actual fraud savings, customer outcomes or authorization to deploy. No operational ship decision is made.
+
+### Explore the project
+
+[20-slide presentation](presentations/fraud_control_merged_warm_polished_Sileshi_Hirpa_Dec_2026.pptx) | [Executed notebook](reports/fraud_experiment_interim.ipynb) | [HTML report](reports/fraud_experiment_interim.html) | [Statistical mastery guide](appendices/README.md) | [Validation evidence](docs/validation_results_20261226.md)
+
+## Detailed executive summary
 
 **Business question.** Could step-up verification reduce fraud loss without unacceptable friction or revenue loss? The frozen design randomizes customers to control or verification, measures loss per enrolled customer, and uses completion and revenue as guardrails. The data and operational replay are synthetic; no customer experiment or rollout is represented here.
 
@@ -59,8 +87,6 @@ bash appendices/run_mastery_audit.sh
 ```
 
 For the eight calculations without the additional tests and Markdown-link checks, run `python appendices/examples/mastery_checks.py`.
-
-The [terminal-ready follow-up prompt](appendices/TERMINAL_MASTER_PROMPT.md) is also retained as an auditable checklist for further independent review.
 
 ## Architecture and workflow
 
@@ -122,10 +148,10 @@ The lock records the tested package versions for this platform, not artifact has
 
 - [Executed notebook](reports/fraud_experiment_interim.ipynb) and [rendered report](reports/fraud_experiment_interim.html): the earlier synthetic snapshot, not a current operational decision.
 - [Mathematical framework](docs/mathematical_framework.md), [economic sensitivity](docs/economic_sensitivity.md), and [literature review](docs/literature_review.md): explanatory context, not additional validated methods.
-- [Retained validation results](docs/validation_results_20261226.md), [sequential diagnostic](docs/sequential_srm_diagnostic_20261226.md), and [historical requirements checklist](docs/master_checklist_20261226.md).
+- [Retained validation results](docs/validation_results_20261226.md), [sequential diagnostic](docs/sequential_srm_diagnostic_20261226.md).
 
 ## References and attribution
 
 - O'Brien, P. C. and Fleming, T. R. (1979). A multiple testing procedure for clinical trials. Biometrics 35, 549–556.
 - Deng, A. et al. (2013). Improving the sensitivity of online controlled experiments by utilizing pre-experiment data. WSDM.
-- See [literature review](docs/literature_review.md) and [third-party licenses](docs/third_party_licenses.md) for additional sources and software attribution.
+- See [literature review](docs/literature_review.md) and [third-party licenses](docs/third_party_licenses/README.md) for additional sources and software attribution.
